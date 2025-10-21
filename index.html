@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riscos dos Astronautas no Espaço - Astronomia e Segurança Espacial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🚀 SDAstrologic</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#riscos" class="nav-link">Riscos</a></li>
+                    <li><a href="#prevencao" class="nav-link">Prevenção</a></li>
+                    <li><a href="#problemas" class="nav-link">Problemas</a></li>
+                    <li><a href="#agencias" class="nav-link">Agências</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Riscos dos Astronautas no Espaço</h1>
+                <p class="hero-subtitle">Explorando os desafios da vida no espaço e as medidas da NASA para proteger nossos exploradores espaciais</p>
+                <button class="cta-button" onclick="scrollToSection('riscos')">Explorar Riscos</button>
+            </div>
+            <div class="hero-image">
+                <img src="images/astronauta_espaco.jpg" alt="Astronauta no espaço" class="floating-astronaut">
+            </div>
+        </section>
+
+        <!-- Riscos Section -->
+        <section id="riscos" class="section">
+            <div class="container">
+                <h2 class="section-title">Principais Riscos no Espaço</h2>
+                <div class="risk-grid">
+                    <div class="risk-card" data-risk="fisica">
+                        <div class="risk-icon">🦴</div>
+                        <h3>Efeitos Físicos</h3>
+                        <p>Perda de massa óssea e muscular devido à microgravidade</p>
+                        <button class="learn-more" onclick="showRiskDetails('fisica')">Saiba Mais</button>
+                    </div>
+                    <div class="risk-card" data-risk="radiacao">
+                        <div class="risk-icon">☢️</div>
+                        <h3>Radiação Espacial</h3>
+                        <p>Exposição a radiação cósmica e solar perigosa</p>
+                        <button class="learn-more" onclick="showRiskDetails('radiacao')">Saiba Mais</button>
+                    </div>
+                    <div class="risk-card" data-risk="cardiovascular">
+                        <div class="risk-icon">❤️</div>
+                        <h3>Sistema Cardiovascular</h3>
+                        <p>Alterações na pressão arterial e circulação</p>
+                        <button class="learn-more" onclick="showRiskDetails('cardiovascular')">Saiba Mais</button>
+                    </div>
+                    <div class="risk-card" data-risk="psicologico">
+                        <div class="risk-icon">🧠</div>
+                        <h3>Efeitos Psicológicos</h3>
+                        <p>Isolamento, confinamento e estresse mental</p>
+                        <button class="learn-more" onclick="showRiskDetails('psicologico')">Saiba Mais</button>
+                    </div>
+                    <div class="risk-card" data-risk="visao">
+                        <div class="risk-icon">👁️</div>
+                        <h3>Problemas de Visão</h3>
+                        <p>Alterações na pressão ocular e acuidade visual</p>
+                        <button class="learn-more" onclick="showRiskDetails('visao')">Saiba Mais</button>
+                    </div>
+                    <div class="risk-card" data-risk="detritos">
+                        <div class="risk-icon">🛡️</div>
+                        <h3>Detritos Espaciais</h3>
+                        <p>Risco de colisão com lixo espacial e micrometeoroides</p>
+                        <button class="learn-more" onclick="showRiskDetails('detritos')">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal para detalhes dos riscos -->
+        <div id="riskModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+
+        <!-- Prevenção Section -->
+        <section id="prevencao" class="section prevention-section">
+            <div class="container">
+                <h2 class="section-title">Medidas Preventivas da NASA</h2>
+                <div class="prevention-content">
+                    <div class="prevention-text">
+                        <div class="prevention-item">
+                            <div class="prevention-icon">💪</div>
+                            <div class="prevention-info">
+                                <h3>Exercícios Físicos</h3>
+                                <p>Programa rigoroso de exercícios diários para combater a perda de massa óssea e muscular. Inclui esteiras, bicicletas ergométricas e equipamentos de resistência.</p>
+                            </div>
+                        </div>
+                        <div class="prevention-item">
+                            <div class="prevention-icon">🥗</div>
+                            <div class="prevention-info">
+                                <h3>Dieta e Suplementação</h3>
+                                <p>Dieta balanceada e suplementos nutricionais específicos para manter a saúde óssea e geral dos astronautas durante as missões.</p>
+                            </div>
+                        </div>
+                        <div class="prevention-item">
+                            <div class="prevention-icon">🔬</div>
+                            <div class="prevention-info">
+                                <h3>Monitoramento da Saúde</h3>
+                                <p>Acompanhamento médico constante antes, durante e após as missões, incluindo exames regulares e avaliações psicológicas.</p>
+                            </div>
+                        </div>
+                        <div class="prevention-item">
+                            <div class="prevention-icon">🛡️</div>
+                            <div class="prevention-info">
+                                <h3>Proteção contra Radiação</h3>
+                                <p>Blindagem especial nas naves e desenvolvimento de novos materiais para minimizar a exposição à radiação cósmica.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prevention-image">
+                        <img src="images/nasa_medidas.jpg" alt="Medidas preventivas da NASA" class="nasa-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problemas Section -->
+        <section id="problemas" class="section problems-section">
+            <div class="container">
+                <h2 class="section-title">Problemas e Impactos</h2>
+                <div class="problems-grid">
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-icon">🏥</div>
+                            <h3>Saúde a Longo Prazo</h3>
+                        </div>
+                        <p>Mesmo com medidas preventivas, astronautas podem enfrentar problemas de saúde persistentes, como maior risco de câncer e degeneração óssea.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-icon">💰</div>
+                            <h3>Custos Elevados</h3>
+                        </div>
+                        <p>As medidas preventivas e monitoramento da saúde aumentam significativamente os custos das missões espaciais.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-icon">⏱️</div>
+                            <h3>Limitações de Missão</h3>
+                        </div>
+                        <p>Os riscos à saúde impõem limitações na duração e frequência das missões, especialmente para viagens de longa duração.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-header">
+                            <div class="problem-icon">🔬</div>
+                            <h3>Pesquisa Contínua</h3>
+                        </div>
+                        <p>Necessidade constante de desenvolver novas tecnologias e realizar pesquisas para mitigar os riscos espaciais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ISS Section -->
+        <section class="section iss-section">
+            <div class="container">
+                <h2 class="section-title">Estação Espacial Internacional</h2>
+                <div class="iss-content">
+                    <div class="iss-text">
+                        <p>A Estação Espacial Internacional (ISS) serve como laboratório para estudar os efeitos da vida no espaço e desenvolver contramedidas para proteger os astronautas. É um ambiente único onde cientistas podem observar diretamente como o corpo humano se adapta à microgravidade.</p>
+                        <ul class="iss-features">
+                            <li>Laboratório de pesquisa em microgravidade</li>
+                            <li>Teste de equipamentos de exercício</li>
+                            <li>Monitoramento médico em tempo real</li>
+                            <li>Desenvolvimento de contramedidas</li>
+                        </ul>
+                    </div>
+                    <div class="iss-image">
+                        <img src="images/iss.jpg" alt="Estação Espacial Internacional" class="iss-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Agencias Espaciais Section -->
+        <section id="agencias" class="section agencias-section">
+            <div class="container">
+                <h2 class="section-title">Agências Espaciais e a Jornada para se Tornar Astronauta</h2>
+                <div class="agencias-content">
+                    <div class="agencias-text">
+                        <p>A jornada para se tornar um astronauta é rigorosa e exige dedicação, conhecimento e preparo físico e mental. As principais agências espaciais do mundo são responsáveis por selecionar e treinar os futuros exploradores do espaço.</p>
+                        <ul class="agencias-list">
+                            <li><strong>Como se tornar astronauta:</strong> Requer formação acadêmica em áreas STEM (Ciência, Tecnologia, Engenharia e Matemática), experiência profissional relevante, excelente saúde física e psicológica, e habilidades de trabalho em equipe.</li>
+                            <li><strong>Curso de formação:</strong> Os candidatos selecionados passam por um treinamento intensivo que inclui simulações de voo, atividades extraveiculares (EVAs), sobrevivência, robótica, sistemas da estação espacial e russo.</li>
+                            <li><strong>Quais agências formam astronautas:</strong> As agências mais conhecidas que formam astronautas incluem a NASA (EUA), a ESA (Agência Espacial Europeia), a Roscosmos (Rússia), a JAXA (Japão) e a CNSA (China).</li>
+                        </ul>
+                        <p>Cada agência tem seus próprios critérios de seleção e programas de treinamento, mas o objetivo comum é preparar indivíduos altamente qualificados para as complexidades e desafios das missões espaciais.</p>
+                    </div>
+                    <div class="agencias-image">
+                        <img src="images/agencias_espaciais.jpg" alt="Agências Espaciais" class="agencias-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AstroRiscos</h3>
+                    <p>Explorando os desafios da vida no espaço e as soluções da NASA para proteger nossos astronautas.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Úteis</h3>
+                    <ul>
+                        <li><a href="https://www.nasa.gov" target="_blank">NASA</a></li>
+                        <li><a href="https://www.esa.int" target="_blank">ESA</a></li>
+                        <li><a href="https://www.spacex.com" target="_blank">SpaceX</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Este site foi criado para fins educacionais sobre astronomia e segurança espacial.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AstroRiscos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
